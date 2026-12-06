@@ -28,7 +28,7 @@
       z-index: 2;
    }
    img {
-      box-shadow: 1px 1px 1pc var(--pico-primary);
+      box-shadow: 0px 0pc 1pc var(--pico-primary);
       border-radius: 6px;
       height: 2pc;
    }

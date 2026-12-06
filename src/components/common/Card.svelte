@@ -20,24 +20,22 @@
 <style>
    h2 {
       color: var(--pico-primary);
-      text-shadow: 1px 1px 2pc var(--pico-primary);
    }
 
    article {
       position: relative;
       text-align: start;
-      border-radius: 1pc 2pc;
-      box-shadow: 3px 3px 1px var(--pico-primary);
+      border-radius: 1pc;
+      box-shadow: -3px 0px 1px var(--pico-primary);
       margin: 0.5pc;
       width: 47%;
       display: inline-block;
       &:hover {
-         transform: translate(3px, 3px);
+         transform: translate(-3px, 0px);
          box-shadow: 0px 0px 0px var(--pico-primary);
       }
 
       img {
-         box-shadow: 1px 1px 1pc var(--pico-primary);
          float: right;
          margin: 0.2pc;
          border-radius: 1pc;
