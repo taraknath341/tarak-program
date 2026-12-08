@@ -10,11 +10,31 @@
          </li>
       </ul>
       <ul>
-         <li><a href="/#/"><IconHome stroke={2} size={28} /></a></li>
-         <li><a href="/#/about"><IconInfoCircle stroke={2} size={28} /></a></li>
-         <li><a href="/#/video"><IconVideo stroke={2} size={28} /></a></li>
-         <li><a href="https://taraknath341.github.io"><IconUserCode stroke={2} size={28} /></a></li>
-         <li><a href="/#/supporters"><IconHeartHandshake stroke={2} size={28} /></a></li>
+         <li>
+            <a href="/#/" data-tooltip="Home" data-placement="bottom">
+               <IconHome stroke={2} size={28} />
+            </a>
+         </li>
+         <li>
+            <a href="/#/about" data-tooltip="About" data-placement="bottom">
+               <IconInfoCircle stroke={2} size={28} />
+            </a>
+         </li>
+         <li>
+            <a href="/#/video" data-tooltip="Video" data-placement="bottom">
+               <IconVideo stroke={2} size={28} />
+            </a>
+         </li>
+         <li>
+            <a href="https://taraknath341.github.io" data-tooltip="Founder Info" data-placement="bottom">
+               <IconUserCode stroke={2} size={28} />
+            </a>
+         </li>
+         <li>
+            <a href="/#/supporters" data-tooltip="Supporters" data-placement="left">
+               <IconHeartHandshake stroke={2} size={28} />
+            </a>
+         </li>
       </ul>
    </nav>
 </header>
