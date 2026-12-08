@@ -1,10 +1,13 @@
 <script>
    import { IconExternalLink } from "@tabler/icons-svelte-runes";
-   const { title, image, content, url } = $props();
+   const { title, image, content, url, other } = $props();
 </script>
 
 <article>
-   <h2>{title}</h2>
+   {#if title}
+      <h2>{title}</h2>
+   {/if}
+
    {#if url}
       <a href={url}>
          <IconExternalLink stroke={2} size={35} />
@@ -14,7 +17,14 @@
    {#if image}
       <img src={image} alt={title} width="80" />
    {/if}
-   <p>{content}</p>
+
+   {#if content}
+      <p>{content}</p>
+   {/if}
+
+   {#if other}
+      {@render other()}
+   {/if}
 </article>
 
 <style>
@@ -25,7 +35,6 @@
    article {
       position: relative;
       text-align: start;
-      border-radius: 1pc;
       box-shadow: -3px 0px 1px var(--pico-primary);
       margin: 0.5pc;
       width: 47%;
