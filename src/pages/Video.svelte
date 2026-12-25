@@ -1,28 +1,37 @@
 <main class="container">
-   <div>
+   <article>
       <iframe
-         src="https://player.vimeo.com/video/1247479508?autopause=0&amp;player_id=0&amp;app_id=58479"
-         title="1000108660"
+         src="https://www.youtube.com/embed/ULib2mSPv04"
+         title="Taraknath Karan Developer Portfolio Video #portfolio #viral #developer #software @tarakpro"
+         frameborder="0"
+         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"
          referrerpolicy="strict-origin-when-cross-origin"
+         allowfullscreen
       ></iframe>
-   </div>
+   </article>
 </main>
 
 <style>
    main {
       text-align: center;
    }
-   div {
+   article {
       background-color: var(--pico-card-background-color);
       justify-content: center;
-      display: inline-flex;
       padding: 0.5pc;
-      width: 355px;
-      height: 440px;
+      width: 100%;
+      height: 500px;
    }
    iframe {
       margin-top: 1.5pc;
-      width: 90%;
+      max-width: 700px;
       height: 90%;
+      width: 100%;
+   }
+
+   @media (max-width: 768px) {
+      article {
+         height: 20pc;
+      }
    }
 </style>
