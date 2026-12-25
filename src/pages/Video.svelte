@@ -23,6 +23,7 @@
       height: 500px;
    }
    iframe {
+      border-radius: 1pc;
       margin-top: 1.5pc;
       max-width: 700px;
       height: 90%;
