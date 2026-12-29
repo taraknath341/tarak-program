@@ -6,7 +6,7 @@
 
 <video-player>
    <video-scaffold-skin style="--media-accent-color: var(--pico-primary);">
-      <vimeo-video src="https://player.vimeo.com/video/1258009479"></vimeo-video>
+      <vimeo-video src="https://vimeo.com/video/1258518574"></vimeo-video>
       <img slot="poster" alt="" />
    </video-scaffold-skin>
 </video-player>
